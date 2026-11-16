@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d18"><title>CSS Loader Animation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero"><h1>CSS Loader Animation</h1><p>Seven lightweight loaders made with pure CSS keyframes</p></header>
+  <section class="loader-list">
+    <article class="loader-card">
+      <div class="preview"><div class="double-ring"><i></i><b></b><em></em></div></div>
+      <div class="code-box"><h2>Double Ring</h2><pre><code>.double-ring {
+  border-top-color: #38bdf8;
+  border-bottom-color: #f472b6;
+  animation: spin 1s linear infinite;
+}</code></pre><button class="copy" data-code=".double-ring { border-top-color: #38bdf8; border-bottom-color: #f472b6; animation: spin 1s linear infinite; }">Copy CSS</button></div>
+    </article>
+    <article class="loader-card">
+      <div class="preview"><div class="ripple"><i></i><b></b></div></div>
+      <div class="code-box"><h2>Ripple</h2><pre><code>.ripple span {
+  border: 4px solid #60a5fa;
+  animation: ripple 1.8s infinite;
+}</code></pre><button class="copy" data-code=".ripple span { border: 4px solid #60a5fa; animation: ripple 1.8s infinite; }">Copy CSS</button></div>
+    </article>
+    <article class="loader-card">
+      <div class="preview"><div class="pulse-grid">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </div></div>
+      <div class="code-box"><h2>Pulse Grid</h2><pre><code>.pulse-grid span {
+  animation: gridPulse .9s
+    infinite ease-in-out;
+}</code></pre><button class="copy" data-code=".pulse-grid span { animation: gridPulse .9s infinite ease-in-out; }">Copy CSS</button></div>
+    </article>
+    <article class="loader-card">
+      <div class="preview"><div class="arc-spinner"></div></div>
+      <div class="code-box"><h2>Arc Spinner</h2><pre><code>.arc {
+  border-top-color: #22c55e;
+  border-right-color: #22c55e;
+  animation: spin .9s linear infinite;
+}</code></pre><button class="copy" data-code=".arc { border-top-color: #22c55e; border-right-color: #22c55e; animation: spin .9s linear infinite; }">Copy CSS</button></div>
+    </article>
+    <article class="loader-card">
+      <div class="preview"><div class="diamond-orbit"><i></i><b></b><em></em><strong></strong></div></div>
+      <div class="code-box"><h2>Diamond Orbit</h2><pre><code>.diamond-orbit {
+  animation: spin 2s linear infinite;
+}</code></pre><button class="copy" data-code=".diamond-orbit { animation: spin 2s linear infinite; }">Copy CSS</button></div>
+    </article>
+    <article class="loader-card">
+      <div class="preview"><div class="rot-square"></div></div>
+      <div class="code-box"><h2>Rotating Square</h2><pre><code>.rot-square {
+  border: 5px solid #c084fc;
+  animation: rotSquare 1.2s
+    infinite ease-in-out;
+}</code></pre><button class="copy" data-code=".rot-square { border: 5px solid #c084fc; animation: rotSquare 1.2s infinite ease-in-out; }">Copy CSS</button></div>
+    </article>
+    <article class="loader-card">
+      <div class="preview"><div class="neon"></div></div>
+      <div class="code-box"><h2>Neon</h2><pre><code>.neon {
+  border: 4px solid #00f7ff;
+  box-shadow: 0 0 24px #00f7ff;
+  animation: pulse 1s infinite;
+}</code></pre><button class="copy" data-code=".neon { border: 4px solid #00f7ff; box-shadow: 0 0 24px #00f7ff; animation: pulse 1s infinite; }">Copy CSS</button></div>
+    </article>
+  </section>
+  <footer><span>CSS LOADER ANIMATION</span><span>PURE CSS · NO DEPENDENCIES</span></footer>
+</main>
+<div class="toast" id="toast">CSS copied to clipboard</div>
+<script src="script.js"></script>
+</body></html>
